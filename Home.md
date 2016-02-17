@@ -1,4 +1,4 @@
 
 Welcome to the Banana-SBit-FX-chain-Magic- wiki!
 ---
-![banan](https://lauriemccabe.files.wordpress.com/2013/06/banana-royal.jpg)
+![banan](file:///var/folders/qz/_d1qm6117hvcj146gw325cx40000gn/T/com.evernote.Evernote/WebKitDnD.IW9Gub/screenshot.png)
